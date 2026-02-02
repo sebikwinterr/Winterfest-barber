@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winterfest Barber</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #111;
+            color: #fff;
+        }
+        header {
+            background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438') center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 4rem;
+            letter-spacing: 3px;
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #1c1c1c;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        form {
+            display: grid;
+            gap: 15px;
+            max-width: 400px;
+            margin: auto;
+        }
+        input, select, button {
+            padding: 12px;
+            border-radius: 5px;
+            border: none;
+            font-size: 1rem;
+        }
+        button {
+            background: #c79a3b;
+            color: #000;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>WINTERFEST BARBER</h1>
+</header>
+
+<section>
+    <h2>Služby</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Pánský střih</h3>
+            <p>Klasika i moderní styl</p>
+            <strong>400 Kč</strong>
+        </div>
+        <div class="card">
+            <h3>Fade / Skin Fade</h3>
+            <p>Precizní přechody</p>
+            <strong>450 Kč</strong>
+        </div>
+        <div class="card">
+            <h3>Vousy</h3>
+            <p>Úprava a tvarování</p>
+            <strong>250 Kč</strong>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Rezervace</h2>
+    <form>
+        <input type="text" placeholder="Jméno a příjmení" required>
+        <input type="email" placeholder="Email" required>
+        <input type="datetime-local" required>
+        <select required>
+            <option value="">Vyber službu</option>
+            <option>Pánský střih</option>
+            <option>Fade / Skin Fade</option>
+            <option>Vousy</option>
+        </select>
+        <button type="submit">Rezervovat termín</button>
+    </form>
+</section>
+
+<section>
+    <h2>Kontakt</h2>
+    <p style="text-align:center;">
+        📍 Pardubice<br>
+        📞 +420 777 000 000<br>
+        📧 winterfestbarber@email.cz
+    </p>
+</section>
+
+<footer>
+    © 2026 Winterfest Barber | Fresh cuts only ✂️
+</footer>
+
+</body>
+</html>
